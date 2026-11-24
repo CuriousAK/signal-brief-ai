@@ -1,63 +1,45 @@
 {
-  "issue": 83,
-  "generated_at": "2026-11-20T20:50:47.577Z",
+  "issue": 84,
+  "generated_at": "2026-11-24T00:28:07.127Z",
   "items": [
-    {
-      "source": "Ahead of AI",
-      "author": "Sebastian Raschka",
-      "date": "2026-11-15",
-      "title": "Understanding Positional Embeddings in Modern LLMs",
-      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "verdict": "WATCH",
-      "takeaways": [
-        "This is a deep technical explainer about how AI models track word order internally, not a new product or tool you can use directly.",
-        "It does not affect any build decisions today, but it may matter later if you are choosing which AI model to license, since this kind of technique can affect how well a model handles long documents like patient records.",
-        "No action needed now. If your technical lead flags that a specific model's context handling is causing problems, this topic is useful background for that conversation."
-      ]
-    },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-11-20",
-      "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/",
+      "date": "2026-11-21",
+      "title": "[AINews] Riemann Hypothesis proved...twice independently",
+      "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
       "verdict": "WATCH",
       "takeaways": [
-        "This is news about Anthropic's stock market debut and Google's Genie 4 developer access, not a product or pricing change you can use today, so there is nothing to build differently right now.",
-        "Worth keeping an eye on whether Anthropic's IPO changes how it prices or supports its AI tools, since that could affect your costs if you rely on their models.",
-        "The excerpt does not say what Genie 4 actually does or how it applies to health tech, so hold off on any action until more details are available."
+        "This excerpt only has a headline and a date, no actual details, so there is nothing concrete to act on yet.",
+        "A math proof about the Riemann Hypothesis does not directly affect health-tech product decisions even if confirmed true.",
+        "Worth a quick follow-up only if later coverage ties this to a specific AI capability, like better encryption or faster drug modeling, otherwise ignore it."
       ]
     },
     {
       "source": "Import AI",
       "author": "Jack Clark",
-      "date": "2026-11-16",
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "url": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
-      "verdict": "WATCH",
+      "date": "2026-11-23",
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+      "url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+      "verdict": "SKIP",
       "takeaways": [
-        "The excerpt only gives teaser headlines about AI self-improvement and a new benchmark called FrontierML, with no real detail on what it does or how it would apply to health-tech products.",
-        "There is nothing here about regulated health data, clinical use, or compliance, so no build decision should change based on this alone.",
-        "Worth tracking because AI systems automating parts of their own development could eventually speed up or cheapen software work your team relies on, but wait for more concrete details before acting."
-      ]
-    },
-    {
-      "source": "Interconnects",
-      "author": "Nathan Lambert",
-      "date": "2026-11-14",
-      "title": "Open-source AI without Jensen",
-      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-      "verdict": "WATCH",
-      "takeaways": [
-        "The excerpt is just a headline and one line, not enough detail to know what actually happened or why it matters.",
-        "If this concerns a major open-source AI leadership or infrastructure change, it could affect which AI models or vendors you rely on, so worth tracking before committing to a platform.",
-        "Do not change any build decisions yet. Wait for more concrete details on what changed and how it affects model availability or cost."
+        "This excerpt is about Chinese chip optimization benchmarks and drone detection research, not relevant to health-tech product decisions.",
+        "No actionable implication for building, buying, or watching in a health-tech context.",
+        "Safe to skip this one unless later sections of the newsletter cover health-specific AI tools."
       ]
     }
   ],
   "misses": [
     {
       "source": "One Useful Thing (Ethan Mollick)",
+      "reason": "No new post in the last 7 days"
+    },
+    {
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "reason": "No new post in the last 7 days"
+    },
+    {
+      "source": "Interconnects (Nathan Lambert)",
       "reason": "No new post in the last 7 days"
     }
   ]
