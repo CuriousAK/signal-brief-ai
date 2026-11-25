@@ -1,18 +1,18 @@
 {
-  "issue": 84,
-  "generated_at": "2026-11-24T00:28:07.127Z",
+  "issue": 85,
+  "generated_at": "2026-11-25T22:02:41.756Z",
   "items": [
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-11-21",
-      "title": "[AINews] Riemann Hypothesis proved...twice independently",
-      "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
+      "date": "2026-11-25",
+      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt only has a headline and a date, no actual details, so there is nothing concrete to act on yet.",
-        "A math proof about the Riemann Hypothesis does not directly affect health-tech product decisions even if confirmed true.",
-        "Worth a quick follow-up only if later coverage ties this to a specific AI capability, like better encryption or faster drug modeling, otherwise ignore it."
+        "This is just a benchmark announcement about a new AI model beating others on general tests, not specific to health-tech use cases.",
+        "Faster code generation speed could eventually lower AI development costs, but there is not enough detail here to act on yet.",
+        "Worth tracking if this model becomes available via API, but no build decision should change based on this alone."
       ]
     },
     {
@@ -23,9 +23,9 @@
       "url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
       "verdict": "SKIP",
       "takeaways": [
-        "This excerpt is about Chinese chip optimization benchmarks and drone detection research, not relevant to health-tech product decisions.",
-        "No actionable implication for building, buying, or watching in a health-tech context.",
-        "Safe to skip this one unless later sections of the newsletter cover health-specific AI tools."
+        "This is about Chinese researchers optimizing Huawei chip performance and drone detection benchmarks, which has no connection to health-tech product decisions.",
+        "The excerpt is too thin and off-topic to extract any actionable insight for a health-tech founder.",
+        "No need to track this unless you later run workloads on Huawei hardware, which is unlikely for most health-tech builds."
       ]
     }
   ],
