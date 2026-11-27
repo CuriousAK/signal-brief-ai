@@ -1,18 +1,18 @@
 {
-  "issue": 85,
-  "generated_at": "2026-11-25T22:02:41.756Z",
+  "issue": 86,
+  "generated_at": "2026-11-27T21:43:49.196Z",
   "items": [
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-11-25",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+      "date": "2026-11-26",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI ",
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
       "verdict": "WATCH",
       "takeaways": [
-        "This is just a benchmark announcement about a new AI model beating others on general tests, not specific to health-tech use cases.",
-        "Faster code generation speed could eventually lower AI development costs, but there is not enough detail here to act on yet.",
-        "Worth tracking if this model becomes available via API, but no build decision should change based on this alone."
+        "This is about Clay, a go-to-market data and automation tool, not a health-tech product, so there is nothing to build from this directly.",
+        "The idea that customers hate manually picking which AI model to use is worth noting if you ever expose AI settings to your own users, keep those choices hidden and automatic.",
+        "The excerpt is too thin to judge the actual technical approach, so just track this as background context on how GTM automation tools are evolving."
       ]
     },
     {
@@ -24,8 +24,8 @@
       "verdict": "SKIP",
       "takeaways": [
         "This is about Chinese researchers optimizing Huawei chip performance and drone detection benchmarks, which has no connection to health-tech product decisions.",
-        "The excerpt is too thin and off-topic to extract any actionable insight for a health-tech founder.",
-        "No need to track this unless you later run workloads on Huawei hardware, which is unlikely for most health-tech builds."
+        "The excerpt is too thin and off-topic to extract any actionable insight for building a health-tech product.",
+        "No action needed, this is general AI infrastructure research not relevant to your roadmap."
       ]
     }
   ],
