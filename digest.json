@@ -1,45 +1,63 @@
 {
-  "issue": 86,
-  "generated_at": "2026-11-27T21:43:49.196Z",
+  "issue": 87,
+  "generated_at": "2026-12-01T03:20:37.460Z",
   "items": [
+    {
+      "source": "One Useful Thing",
+      "author": "Ethan Mollick",
+      "date": "2026-11-30",
+      "title": "The Organizational AI Gap",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "verdict": "WATCH",
+      "takeaways": [
+        "The excerpt is too thin to judge. It only gives a title and tagline, not actual findings or recommendations.",
+        "The phrase 'single-player AIs in a multiplayer world' hints at a gap between individual AI tool use and team or organizational workflows, which is worth tracking if you plan to roll out AI tools across your staff.",
+        "Before making any build decisions, find the full article to see what specific organizational problems or solutions are discussed."
+      ]
+    },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-11-26",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI ",
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "date": "2026-11-30",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
       "verdict": "WATCH",
       "takeaways": [
-        "This is about Clay, a go-to-market data and automation tool, not a health-tech product, so there is nothing to build from this directly.",
-        "The idea that customers hate manually picking which AI model to use is worth noting if you ever expose AI settings to your own users, keep those choices hidden and automatic.",
-        "The excerpt is too thin to judge the actual technical approach, so just track this as background context on how GTM automation tools are evolving."
+        "This is a high-level opinion piece about AI progress predictions, not a specific product or tool, so there is nothing to build from it directly.",
+        "The excerpt is too thin to know what specific claims or evidence it discusses, so treat this as background reading rather than a signal to act on.",
+        "Worth a skim later to see if investor disagreements mentioned relate to AI capability timelines that could affect your product roadmap, but do not change any build decisions based on this alone."
       ]
     },
     {
       "source": "Import AI",
       "author": "Jack Clark",
-      "date": "2026-11-23",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
-      "url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
-      "verdict": "SKIP",
+      "date": "2026-11-30",
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "verdict": "WATCH",
       "takeaways": [
-        "This is about Chinese researchers optimizing Huawei chip performance and drone detection benchmarks, which has no connection to health-tech product decisions.",
-        "The excerpt is too thin and off-topic to extract any actionable insight for building a health-tech product.",
-        "No action needed, this is general AI infrastructure research not relevant to your roadmap."
+        "This excerpt only mentions general robotics and AI research trends, not anything specific to health-tech products or regulations.",
+        "The claims about 'singularity' and general-purpose robotics are speculative and not actionable for building a health-tech product today.",
+        "Keep an eye on future issues for more concrete details, but there is nothing here that should change your current build plans."
+      ]
+    },
+    {
+      "source": "Interconnects",
+      "author": "Nathan Lambert",
+      "date": "2026-11-30",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "verdict": "WATCH",
+      "takeaways": [
+        "This excerpt is just a pointer to talks/slides about post-training and open models, with no real detail on content or findings, so there is nothing concrete to act on yet.",
+        "Worth tracking because post-training techniques and open model progress can affect which AI models you choose or fine-tune for health-tech products, but wait for the actual content before deciding anything.",
+        "Do not change any build plans based on this post alone since it is too thin to judge what was actually said."
       ]
     }
   ],
   "misses": [
     {
-      "source": "One Useful Thing (Ethan Mollick)",
-      "reason": "No new post in the last 7 days"
-    },
-    {
       "source": "Ahead of AI (Sebastian Raschka)",
-      "reason": "No new post in the last 7 days"
-    },
-    {
-      "source": "Interconnects (Nathan Lambert)",
       "reason": "No new post in the last 7 days"
     }
   ]
