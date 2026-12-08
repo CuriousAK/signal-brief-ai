@@ -1,61 +1,52 @@
 {
-  "issue": 89,
-  "generated_at": "2026-12-04T21:16:28.199Z",
+  "issue": 90,
+  "generated_at": "2026-12-08T02:41:23.620Z",
   "items": [
-    {
-      "source": "One Useful Thing",
-      "author": "Ethan Mollick",
-      "date": "2026-11-30",
-      "title": "The Organizational AI Gap",
-      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "verdict": "WATCH",
-      "takeaways": [
-        "The excerpt is just a title and tagline, too thin to extract a concrete build decision from.",
-        "The phrase suggests individual employees may be using AI tools on their own while company-wide workflows and systems do not yet support AI, which could be worth tracking as a staffing or training issue.",
-        "Before acting, read the full post to see if it offers specific guidance on rolling out AI across a team rather than just for individual use."
-      ]
-    },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-04",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "date": "2026-12-07",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
       "verdict": "WATCH",
       "takeaways": [
-        "This is about an AI services firm backed by Anthropic that builds custom software for clients, not a specific health-tech tool, so there is nothing to build from this yet.",
-        "The themes mentioned, like code getting cheap and keeping teams small, hint that custom software may get faster and cheaper to build, which is worth tracking for future vendor or hiring decisions.",
-        "The excerpt is too thin to judge pricing or project selection details, so wait for more specifics before changing any plans."
-      ]
-    },
-    {
-      "source": "Import AI",
-      "author": "Jack Clark",
-      "date": "2026-11-30",
-      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-      "verdict": "WATCH",
-      "takeaways": [
-        "This excerpt is mostly vague teasers about robotics and datacenters with no real detail, so there is nothing concrete to act on yet.",
-        "Watch for future issues that explain what the robotics or self-healing datacenter research actually does, since those could matter for automation or infrastructure costs later.",
-        "Ignore the singularity talk. It is speculation, not something that should change any product or engineering decision right now."
+        "This is about manufacturing personalized cell therapies at single-patient batch sizes, not a general health-tech product play, so it only matters if you are in biomanufacturing or adjacent supply chains.",
+        "The core problem described, making custom medicine as cheap as mass-produced pills, is worth tracking since solving it could change cost structures for any therapy requiring patient-specific production.",
+        "The excerpt is too thin to judge the actual technology or business model, so hold off on any build decisions until more concrete details on the robotics approach or economics are available."
       ]
     },
     {
       "source": "Interconnects",
       "author": "Nathan Lambert",
-      "date": "2026-12-02",
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "date": "2026-12-07",
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "verdict": "WATCH",
+      "takeaways": [
+        "This excerpt is too thin to judge since it only gives a title and a one line summary, not the actual content or evidence.",
+        "The topic, how human factors and team contributions get overlooked in AI development, could matter for how you structure your own team and vendor relationships, but there is nothing concrete here to act on yet.",
+        "Keep an eye out for the full article before making any decisions, since right now there is no specific guidance on what to build or change."
+      ]
+    },
+    {
+      "source": "Import AI",
+      "author": "Jack Clark",
+      "date": "2026-12-07",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
       "verdict": "SKIP",
       "takeaways": [
-        "This excerpt is just a podcast announcement with no details on content, so there is nothing actionable to build or change.",
-        "Topics mentioned like US-China AI competition and model releases are general industry news, not specific enough to affect your product decisions.",
-        "If you want to track this, wait for actual show notes or a summary with specifics before spending time on it."
+        "This excerpt is just an intro with no real content about research or products, so there is nothing actionable here.",
+        "The actual newsletter likely covers topics like AI research benchmarks and a cell LLM, but no details are given in this excerpt to judge relevance.",
+        "Wait for a future issue or the full content before deciding if anything here affects your product plans."
       ]
     }
   ],
   "misses": [
+    {
+      "source": "One Useful Thing (Ethan Mollick)",
+      "reason": "No new post in the last 7 days"
+    },
     {
       "source": "Ahead of AI (Sebastian Raschka)",
       "reason": "No new post in the last 7 days"
