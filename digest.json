@@ -1,18 +1,31 @@
 {
-  "issue": 90,
-  "generated_at": "2026-12-08T02:41:23.620Z",
+  "issue": 91,
+  "generated_at": "2026-12-10T03:48:53.373Z",
   "items": [
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-07",
-      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "url": "https://latent.space/p/multiply/",
+      "date": "2026-12-09",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
       "verdict": "WATCH",
       "takeaways": [
-        "This is about manufacturing personalized cell therapies at single-patient batch sizes, not a general health-tech product play, so it only matters if you are in biomanufacturing or adjacent supply chains.",
-        "The core problem described, making custom medicine as cheap as mass-produced pills, is worth tracking since solving it could change cost structures for any therapy requiring patient-specific production.",
-        "The excerpt is too thin to judge the actual technology or business model, so hold off on any build decisions until more concrete details on the robotics approach or economics are available."
+        "This is about a general image editing AI model, not health specific, so there is no immediate build decision here.",
+        "If you use product photos, marketing images, or patient facing visuals, tools like this could soon reduce your need for a designer or Photoshop subscription.",
+        "The excerpt is too thin to judge real capabilities or health data safety, so treat this as something to track rather than act on yet."
+      ]
+    },
+    {
+      "source": "Import AI",
+      "author": "Jack Clark",
+      "date": "2026-12-07",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "verdict": "WATCH",
+      "takeaways": [
+        "This excerpt is just an intro and personal note, it has no actual details on the benchmark, research, or product mentioned.",
+        "Nothing here is specific enough to inform a build decision right now, so just note the issue exists and revisit if a fuller summary surfaces.",
+        "Watch for follow-up coverage of the cell LLM and research agent items mentioned in the title, since those could be relevant to health-tech but no details are given yet."
       ]
     },
     {
@@ -23,22 +36,9 @@
       "url": "https://www.interconnects.ai/p/rsis-human-factors",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt is too thin to judge since it only gives a title and a one line summary, not the actual content or evidence.",
-        "The topic, how human factors and team contributions get overlooked in AI development, could matter for how you structure your own team and vendor relationships, but there is nothing concrete here to act on yet.",
-        "Keep an eye out for the full article before making any decisions, since right now there is no specific guidance on what to build or change."
-      ]
-    },
-    {
-      "source": "Import AI",
-      "author": "Jack Clark",
-      "date": "2026-12-07",
-      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
-      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-      "verdict": "SKIP",
-      "takeaways": [
-        "This excerpt is just an intro with no real content about research or products, so there is nothing actionable here.",
-        "The actual newsletter likely covers topics like AI research benchmarks and a cell LLM, but no details are given in this excerpt to judge relevance.",
-        "Wait for a future issue or the full content before deciding if anything here affects your product plans."
+        "This post is about how AI progress depends on human factors like emotions and team dynamics, not a specific tool or technique you could build with right now.",
+        "The excerpt is too thin to act on. Keep an eye out for a fuller summary before deciding if it matters for your product or hiring decisions.",
+        "If the full piece discusses how people adopt or trust AI systems, it could later inform how you design AI features so clinicians and patients actually use them."
       ]
     }
   ],
