@@ -1,18 +1,18 @@
 {
-  "issue": 91,
-  "generated_at": "2026-12-10T03:48:53.373Z",
+  "issue": 92,
+  "generated_at": "2026-12-12T06:14:13.985Z",
   "items": [
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-09",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "date": "2026-12-12",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
       "verdict": "WATCH",
       "takeaways": [
-        "This is about a general image editing AI model, not health specific, so there is no immediate build decision here.",
-        "If you use product photos, marketing images, or patient facing visuals, tools like this could soon reduce your need for a designer or Photoshop subscription.",
-        "The excerpt is too thin to judge real capabilities or health data safety, so treat this as something to track rather than act on yet."
+        "The excerpt is mostly hype language and a headline, it does not give real details on what this model can do for a health-tech product.",
+        "The mention of a kernel benchmark and letting an AI coding tool work unsupervised for a full day is interesting for engineering workflows, but not enough detail to act on yet.",
+        "Keep an eye on future updates about cost and capability, but do not change any build plans based on this alone."
       ]
     },
     {
@@ -21,24 +21,24 @@
       "date": "2026-12-07",
       "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
       "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-      "verdict": "WATCH",
+      "verdict": "SKIP",
       "takeaways": [
-        "This excerpt is just an intro and personal note, it has no actual details on the benchmark, research, or product mentioned.",
-        "Nothing here is specific enough to inform a build decision right now, so just note the issue exists and revisit if a fuller summary surfaces.",
-        "Watch for follow-up coverage of the cell LLM and research agent items mentioned in the title, since those could be relevant to health-tech but no details are given yet."
+        "This excerpt is just an intro and personal note, it has no actual research content or details to act on.",
+        "The mentioned topics like semi-autonomous AI research and a cell LLM from Google are not explained here, so there is nothing concrete to evaluate yet.",
+        "Wait for a future issue or the full article before deciding if this is worth tracking."
       ]
     },
     {
       "source": "Interconnects",
       "author": "Nathan Lambert",
-      "date": "2026-12-07",
-      "title": "RSI's human factors",
-      "url": "https://www.interconnects.ai/p/rsis-human-factors",
-      "verdict": "WATCH",
+      "date": "2026-12-11",
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "verdict": "SKIP",
       "takeaways": [
-        "This post is about how AI progress depends on human factors like emotions and team dynamics, not a specific tool or technique you could build with right now.",
-        "The excerpt is too thin to act on. Keep an eye out for a fuller summary before deciding if it matters for your product or hiring decisions.",
-        "If the full piece discusses how people adopt or trust AI systems, it could later inform how you design AI features so clinicians and patients actually use them."
+        "This excerpt is just a conference talk announcement with no technical details or advice shared yet.",
+        "Nothing here affects any build, product, or hiring decision for a health-tech founder.",
+        "If a future post shares the actual talk content or advice, it could be worth a second look."
       ]
     }
   ],
