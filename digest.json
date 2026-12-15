@@ -1,44 +1,44 @@
 {
-  "issue": 92,
-  "generated_at": "2026-12-12T06:14:13.985Z",
+  "issue": 93,
+  "generated_at": "2026-12-15T10:24:21.467Z",
   "items": [
     {
-      "source": "Latent Space",
-      "author": "swyx",
+      "source": "Ahead of AI",
+      "author": "Sebastian Raschka",
       "date": "2026-12-12",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt is mostly hype language and a headline, it does not give real details on what this model can do for a health-tech product.",
-        "The mention of a kernel benchmark and letting an AI coding tool work unsupervised for a full day is interesting for engineering workflows, but not enough detail to act on yet.",
-        "Keep an eye on future updates about cost and capability, but do not change any build plans based on this alone."
+        "This is a technical deep dive on how AI model designs evolved between research labs, not something that changes any product decision right now.",
+        "The excerpt is too thin to judge real content since it only gives a title and short description, so treat this as background reading rather than action.",
+        "If you want to track AI trends, note the source and check back later for specifics, but no need to pull engineering time into this today."
       ]
     },
     {
-      "source": "Import AI",
-      "author": "Jack Clark",
-      "date": "2026-12-07",
-      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
-      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-      "verdict": "SKIP",
+      "source": "Latent Space",
+      "author": "swyx",
+      "date": "2026-12-15",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "verdict": "WATCH",
       "takeaways": [
-        "This excerpt is just an intro and personal note, it has no actual research content or details to act on.",
-        "The mentioned topics like semi-autonomous AI research and a cell LLM from Google are not explained here, so there is nothing concrete to evaluate yet.",
-        "Wait for a future issue or the full article before deciding if this is worth tracking."
+        "This excerpt only gives a headline and one teaser line, so there is not enough detail yet to change any build plans.",
+        "The idea of a model and a person sharing the same computer in real time could matter later for support tools or automation, so keep an eye on it.",
+        "Wait for more concrete details on what the tool actually does and how it is used before considering any investment of engineering time."
       ]
     },
     {
       "source": "Interconnects",
       "author": "Nathan Lambert",
-      "date": "2026-12-11",
-      "title": "Advice for new people in ML",
-      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-      "verdict": "SKIP",
+      "date": "2026-12-14",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "verdict": "WATCH",
       "takeaways": [
-        "This excerpt is just a conference talk announcement with no technical details or advice shared yet.",
-        "Nothing here affects any build, product, or hiring decision for a health-tech founder.",
-        "If a future post shares the actual talk content or advice, it could be worth a second look."
+        "The excerpt just lists new model names (Kimi K3.1 Pro, Inkling-Small, Amazon Ergo) with no details on capability, cost, or licensing, so there is nothing concrete to act on yet.",
+        "Keep an eye on these releases over the next few weeks to see if any offer better price or performance for health-tech use cases like chat support or document processing.",
+        "Do not switch or commit engineering resources based on this alone, treat it as a heads up that the open model landscape is shifting."
       ]
     }
   ],
@@ -48,7 +48,7 @@
       "reason": "No new post in the last 7 days"
     },
     {
-      "source": "Ahead of AI (Sebastian Raschka)",
+      "source": "Import AI (Jack Clark)",
       "reason": "No new post in the last 7 days"
     }
   ]
