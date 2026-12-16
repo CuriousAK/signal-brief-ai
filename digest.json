@@ -1,6 +1,6 @@
 {
-  "issue": 93,
-  "generated_at": "2026-12-15T10:24:21.467Z",
+  "issue": 94,
+  "generated_at": "2026-12-16T21:27:12.739Z",
   "items": [
     {
       "source": "Ahead of AI",
@@ -10,35 +10,35 @@
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "verdict": "WATCH",
       "takeaways": [
-        "This is a technical deep dive on how AI model designs evolved between research labs, not something that changes any product decision right now.",
-        "The excerpt is too thin to judge real content since it only gives a title and short description, so treat this as background reading rather than action.",
-        "If you want to track AI trends, note the source and check back later for specifics, but no need to pull engineering time into this today."
+        "This excerpt only describes how different AI labs borrow architecture ideas from each other, it does not give specific details to act on yet.",
+        "Worth knowing that AI model design is a fast-moving, shared field between US and Chinese labs, which means better or cheaper models may keep appearing from multiple sources.",
+        "No immediate build decision here, just keep this on your radar as general context for how the AI landscape evolves."
       ]
     },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-15",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "date": "2026-12-16",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt only gives a headline and one teaser line, so there is not enough detail yet to change any build plans.",
-        "The idea of a model and a person sharing the same computer in real time could matter later for support tools or automation, so keep an eye on it.",
-        "Wait for more concrete details on what the tool actually does and how it is used before considering any investment of engineering time."
+        "This excerpt is too thin to judge. It only gives a headline and a teaser line, with no real detail on what the model can actually do or how it applies to health data.",
+        "If this points to AI being able to reconstruct documents from partial or damaged data, it is worth tracking for use cases like recovering incomplete medical records or scanned forms, but nothing here confirms that yet.",
+        "Do not change any build plans based on this alone. Wait for a fuller writeup or demo before deciding if it is relevant to your product."
       ]
     },
     {
       "source": "Interconnects",
       "author": "Nathan Lambert",
-      "date": "2026-12-14",
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "date": "2026-12-15",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt just lists new model names (Kimi K3.1 Pro, Inkling-Small, Amazon Ergo) with no details on capability, cost, or licensing, so there is nothing concrete to act on yet.",
-        "Keep an eye on these releases over the next few weeks to see if any offer better price or performance for health-tech use cases like chat support or document processing.",
-        "Do not switch or commit engineering resources based on this alone, treat it as a heads up that the open model landscape is shifting."
+        "The excerpt is too thin to judge properly, it only mentions a title about trusting download metrics and a note about local model adoption growing in 2026.",
+        "If local AI models are becoming more popular, this could matter later for running health data processing on-device instead of the cloud, which helps with privacy, but there are no details here yet to act on.",
+        "Keep an eye on this topic but do not change any build plans based on this snippet alone, read the full post first."
       ]
     }
   ],
