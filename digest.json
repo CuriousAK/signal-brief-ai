@@ -1,6 +1,6 @@
 {
-  "issue": 94,
-  "generated_at": "2026-12-16T21:27:12.739Z",
+  "issue": 95,
+  "generated_at": "2026-12-18T17:56:05.596Z",
   "items": [
     {
       "source": "Ahead of AI",
@@ -10,22 +10,22 @@
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt only describes how different AI labs borrow architecture ideas from each other, it does not give specific details to act on yet.",
-        "Worth knowing that AI model design is a fast-moving, shared field between US and Chinese labs, which means better or cheaper models may keep appearing from multiple sources.",
-        "No immediate build decision here, just keep this on your radar as general context for how the AI landscape evolves."
+        "This is a deep technical history of how AI model architectures evolved between US and Chinese research labs, not something that changes any product decision today.",
+        "The excerpt alone is too thin to tell if there is a specific technique worth copying, so just note it as something to skim later for background context.",
+        "Ignore this for now unless you are personally training or fine-tuning models, since most health-tech builders will use existing AI APIs rather than build model architecture from scratch."
       ]
     },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-16",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "date": "2026-12-18",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt is too thin to judge. It only gives a headline and a teaser line, with no real detail on what the model can actually do or how it applies to health data.",
-        "If this points to AI being able to reconstruct documents from partial or damaged data, it is worth tracking for use cases like recovering incomplete medical records or scanned forms, but nothing here confirms that yet.",
-        "Do not change any build plans based on this alone. Wait for a fuller writeup or demo before deciding if it is relevant to your product."
+        "This excerpt is just an intro to a podcast episode and does not contain any real detail or argument yet, so there is nothing to act on right now.",
+        "The title suggests the episode argues against the idea of fully automated 'dark factories' for software, which could be relevant if you are evaluating how much to automate engineering or operations, but wait for the actual content before drawing conclusions.",
+        "Worth queuing up to watch later if you are curious about how much human oversight a respected tech CEO thinks is still needed, but do not change any build plans based on this alone."
       ]
     },
     {
@@ -36,9 +36,9 @@
       "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt is too thin to judge properly, it only mentions a title about trusting download metrics and a note about local model adoption growing in 2026.",
-        "If local AI models are becoming more popular, this could matter later for running health data processing on-device instead of the cloud, which helps with privacy, but there are no details here yet to act on.",
-        "Keep an eye on this topic but do not change any build plans based on this snippet alone, read the full post first."
+        "The excerpt is too thin to judge; it only mentions download metrics and a predicted rise in local model use, with no real detail.",
+        "If local (on-device or self-hosted) AI models are becoming more popular in 2026, this could matter later for health-tech apps needing data privacy, but it is not actionable yet.",
+        "Do not rely on Hugging Face download counts alone to judge which AI models are trustworthy or production-ready; wait for more concrete guidance before changing any build plans."
       ]
     }
   ],
