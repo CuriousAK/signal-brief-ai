@@ -1,52 +1,61 @@
 {
-  "issue": 95,
-  "generated_at": "2026-12-18T17:56:05.596Z",
+  "issue": 96,
+  "generated_at": "2026-12-21T21:21:45.226Z",
   "items": [
+    {
+      "source": "One Useful Thing",
+      "author": "Ethan Mollick",
+      "date": "2026-12-21",
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "verdict": "WATCH",
+      "takeaways": [
+        "The excerpt only gives a title and one vague line, there is no real detail about what changed or why it matters.",
+        "It mentions a model called Opus 5.6 but gives no specifics on capabilities, so there is nothing concrete to act on yet.",
+        "Worth checking the full post later before making any build decisions, but not enough here to change your roadmap today."
+      ]
+    },
     {
       "source": "Ahead of AI",
       "author": "Sebastian Raschka",
-      "date": "2026-12-12",
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "date": "2026-12-19",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
       "verdict": "WATCH",
       "takeaways": [
-        "This is a deep technical history of how AI model architectures evolved between US and Chinese research labs, not something that changes any product decision today.",
-        "The excerpt alone is too thin to tell if there is a specific technique worth copying, so just note it as something to skim later for background context.",
-        "Ignore this for now unless you are personally training or fine-tuning models, since most health-tech builders will use existing AI APIs rather than build model architecture from scratch."
+        "The excerpt only gives a title and date, not actual details about these research topics, so there is nothing concrete to act on yet.",
+        "Keep an eye out for the full article since topics like open-weight AI models could affect future build-or-buy decisions for your product.",
+        "No action needed right now. Revisit this once more details are available."
       ]
     },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-18",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "url": "https://latent.space/p/atlassian/",
+      "date": "2026-12-21",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt is just an intro to a podcast episode and does not contain any real detail or argument yet, so there is nothing to act on right now.",
-        "The title suggests the episode argues against the idea of fully automated 'dark factories' for software, which could be relevant if you are evaluating how much to automate engineering or operations, but wait for the actual content before drawing conclusions.",
-        "Worth queuing up to watch later if you are curious about how much human oversight a respected tech CEO thinks is still needed, but do not change any build plans based on this alone."
+        "The excerpt mentions startups reaching $2M revenue quickly and a shift toward building products for AI agents rather than human users, but gives no specifics on how this applies to health-tech.",
+        "Worth keeping an eye on the idea of building for agents since health-tech may eventually need to support AI tools acting on behalf of patients or providers, not just human users.",
+        "Too little detail here to make any build decisions now. Watch for the actual podcast or article content before acting."
       ]
     },
     {
       "source": "Interconnects",
       "author": "Nathan Lambert",
-      "date": "2026-12-15",
-      "title": "Can you trust Hugging Face downloads as a metric of success?",
-      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "date": "2026-12-19",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt is too thin to judge; it only mentions download metrics and a predicted rise in local model use, with no real detail.",
-        "If local (on-device or self-hosted) AI models are becoming more popular in 2026, this could matter later for health-tech apps needing data privacy, but it is not actionable yet.",
-        "Do not rely on Hugging Face download counts alone to judge which AI models are trustworthy or production-ready; wait for more concrete guidance before changing any build plans."
+        "This is a debate about whether AI safety research should stay closed (Anthropic's approach) or be shared openly, which could affect which AI vendors you can rely on long term.",
+        "The excerpt is too thin to know specifics, so do not change any build plans yet, just note that AI safety policy is a contested and evolving area.",
+        "Keep watching how major AI labs handle transparency and safety, since this could affect vendor trust and compliance requirements for health-tech down the road."
       ]
     }
   ],
   "misses": [
-    {
-      "source": "One Useful Thing (Ethan Mollick)",
-      "reason": "No new post in the last 7 days"
-    },
     {
       "source": "Import AI (Jack Clark)",
       "reason": "No new post in the last 7 days"
