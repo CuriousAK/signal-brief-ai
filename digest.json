@@ -1,6 +1,6 @@
 {
-  "issue": 96,
-  "generated_at": "2026-12-21T21:21:45.226Z",
+  "issue": 97,
+  "generated_at": "2026-12-23T19:23:42.120Z",
   "items": [
     {
       "source": "One Useful Thing",
@@ -10,35 +10,35 @@
       "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt only gives a title and one vague line, there is no real detail about what changed or why it matters.",
-        "It mentions a model called Opus 5.6 but gives no specifics on capabilities, so there is nothing concrete to act on yet.",
-        "Worth checking the full post later before making any build decisions, but not enough here to change your roadmap today."
+        "This excerpt is too thin to act on. It only mentions a model name (Opus 5.6) and a vague claim that things are changing fast, with no details on what was actually built or how.",
+        "Keep an eye on new Claude model releases since capability jumps can affect what AI features are feasible for your product, but do not change any build plans based on this alone.",
+        "If you want a real signal, find the full post and look for specifics on what the model can now do that it could not do before."
       ]
     },
     {
       "source": "Ahead of AI",
       "author": "Sebastian Raschka",
-      "date": "2026-12-19",
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "date": "2026-12-21",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt only gives a title and date, not actual details about these research topics, so there is nothing concrete to act on yet.",
-        "Keep an eye out for the full article since topics like open-weight AI models could affect future build-or-buy decisions for your product.",
-        "No action needed right now. Revisit this once more details are available."
+        "This excerpt only poses the question of whether coding is still worth learning, it does not give the author's actual answer or reasoning.",
+        "There is nothing here yet that should change how you hire, train, or build your product.",
+        "Worth checking back once the full argument is available, since it could affect decisions about hiring engineers versus relying on AI coding tools."
       ]
     },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-21",
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "date": "2026-12-23",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
       "verdict": "WATCH",
       "takeaways": [
-        "The excerpt mentions startups reaching $2M revenue quickly and a shift toward building products for AI agents rather than human users, but gives no specifics on how this applies to health-tech.",
-        "Worth keeping an eye on the idea of building for agents since health-tech may eventually need to support AI tools acting on behalf of patients or providers, not just human users.",
-        "Too little detail here to make any build decisions now. Watch for the actual podcast or article content before acting."
+        "This excerpt only previews a podcast conversation about new coding agent interaction modes, it does not explain what they do or how they would apply to your product.",
+        "If your team uses AI coding assistants internally, have an engineer listen to this episode to see if these new modes could speed up development, but this is not something to act on yet.",
+        "No concrete detail here about patient data, compliance, or health-tech specific use cases, so treat this as general developer tooling news to track, not a build decision."
       ]
     },
     {
@@ -49,9 +49,9 @@
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "verdict": "WATCH",
       "takeaways": [
-        "This is a debate about whether AI safety research should stay closed (Anthropic's approach) or be shared openly, which could affect which AI vendors you can rely on long term.",
-        "The excerpt is too thin to know specifics, so do not change any build plans yet, just note that AI safety policy is a contested and evolving area.",
-        "Keep watching how major AI labs handle transparency and safety, since this could affect vendor trust and compliance requirements for health-tech down the road."
+        "This is a policy debate about whether AI safety research should be open or kept closed, not a specific product or tool you can use today.",
+        "Worth tracking because if major AI labs restrict access to safety research, it could affect which AI models and vendors you can rely on for health data tasks.",
+        "No action needed right now since the excerpt does not give concrete details on new rules, tools, or timelines that affect your build decisions."
       ]
     }
   ],
