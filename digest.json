@@ -1,6 +1,6 @@
 {
-  "issue": 97,
-  "generated_at": "2026-12-23T19:23:42.120Z",
+  "issue": 98,
+  "generated_at": "2026-12-25T19:06:52.651Z",
   "items": [
     {
       "source": "One Useful Thing",
@@ -10,9 +10,9 @@
       "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt is too thin to act on. It only mentions a model name (Opus 5.6) and a vague claim that things are changing fast, with no details on what was actually built or how.",
-        "Keep an eye on new Claude model releases since capability jumps can affect what AI features are feasible for your product, but do not change any build plans based on this alone.",
-        "If you want a real signal, find the full post and look for specifics on what the model can now do that it could not do before."
+        "The excerpt is too thin to judge. It only mentions a model name (Opus 5.6) and vague claims of fast change, with no details on capabilities or use cases.",
+        "Worth tracking as a headline, but do not make any build or budget decisions based on this alone.",
+        "If you want a real signal, wait for a follow up post or demo that explains what this model actually does differently."
       ]
     },
     {
@@ -23,22 +23,22 @@
       "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt only poses the question of whether coding is still worth learning, it does not give the author's actual answer or reasoning.",
-        "There is nothing here yet that should change how you hire, train, or build your product.",
-        "Worth checking back once the full argument is available, since it could affect decisions about hiring engineers versus relying on AI coding tools."
+        "This excerpt is just the setup for an opinion piece about whether coding skills still matter, it does not yet contain the actual argument or evidence.",
+        "No specific facts or recommendations are given here, so there is nothing to act on yet for hiring or build decisions.",
+        "Worth tracking if you are deciding whether to invest in technical co-founders versus relying on AI coding tools, but wait for the full content before deciding anything."
       ]
     },
     {
       "source": "Latent Space",
       "author": "swyx",
-      "date": "2026-12-23",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "url": "https://latent.space/p/openai-agentic-modes/",
+      "date": "2026-12-24",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
       "verdict": "WATCH",
       "takeaways": [
-        "This excerpt only previews a podcast conversation about new coding agent interaction modes, it does not explain what they do or how they would apply to your product.",
-        "If your team uses AI coding assistants internally, have an engineer listen to this episode to see if these new modes could speed up development, but this is not something to act on yet.",
-        "No concrete detail here about patient data, compliance, or health-tech specific use cases, so treat this as general developer tooling news to track, not a build decision."
+        "This is about an AI tool that reviews code and was given permission by customers to merge changes automatically, sometimes faster than the company expected. For health-tech, where code bugs can affect patient data or safety, this is worth watching before adopting any auto-merge AI tools in your own dev process.",
+        "The excerpt is too short to tell how reliable this bot actually is or what guardrails exist, so do not treat this as proof that AI code review is safe enough for regulated health software yet.",
+        "If you use contractors or an outsourced dev team, ask whether they use AI code review tools and whether those tools can merge code without a human double-check, especially for anything touching patient data."
       ]
     },
     {
@@ -49,9 +49,9 @@
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "verdict": "WATCH",
       "takeaways": [
-        "This is a policy debate about whether AI safety research should be open or kept closed, not a specific product or tool you can use today.",
-        "Worth tracking because if major AI labs restrict access to safety research, it could affect which AI models and vendors you can rely on for health data tasks.",
-        "No action needed right now since the excerpt does not give concrete details on new rules, tools, or timelines that affect your build decisions."
+        "This is a debate about whether AI safety research should stay closed (Anthropic's approach) or be shared openly, which could affect which AI vendors and models you rely on long term.",
+        "If major labs restrict knowledge sharing, smaller health-tech companies may have less access to safety research that could help them build responsibly, so track how this policy debate unfolds.",
+        "The excerpt is too thin to act on now. There are no concrete details on what guardrails are being discussed or how they would affect product decisions, so this stays a watch item, not a build decision."
       ]
     }
   ],
